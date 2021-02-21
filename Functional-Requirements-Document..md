@@ -16,5 +16,6 @@
 |13 |Track delivery driver via GPS. |Med |Mapping with icon of location. |
 |14 |Rate service. |Low |1-5 stars. |
 |15 |Recommendation comments. |Low |Message box. |
+|16 |Age Verification. |High | For alcohol and tobacco purchases. |  
 
  
