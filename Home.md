@@ -4,3 +4,5 @@
 [Non-Functional Requirements.](https://github.com/ZaneKesler/grocery/wiki/Non-functional-Requirements-Document.)
 
 [Use-Case Diagram.](https://github.com/ZaneKesler/grocery/wiki/Use-Case-Diagram)
+
+[Improved Use-Case Diagram](https://github.com/ZaneKesler/grocery/wiki/Improved-Use-Case-Diagram)
