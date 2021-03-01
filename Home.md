@@ -6,3 +6,5 @@
 [Use-Case Diagram.](https://github.com/ZaneKesler/grocery/wiki/Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/ZaneKesler/grocery/wiki/Improved-Use-Case-Diagram)
+
+Improved Use-Case Diagram](https://github.com/ZaneKesler/grocery/wiki/Improved-Use-Case-Diagram-%232)
